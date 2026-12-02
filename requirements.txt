@@ -1,0 +1,10 @@
+# Dependances du Lecteur Olympus RS31H (v1.2.3)
+# Installation : py -m pip install -r requirements.txt
+
+pygame              # lecture audio
+mutagen             # duree des fichiers audio
+hidapi              # pedalier Olympus RS31H (module "hid")
+tkinterdnd2         # glisser-deposer de fichiers
+faster-whisper      # transcription hors ligne (installe aussi ctranslate2 et onnxruntime)
+av                  # decodage audio (.m4a) - installe avec faster-whisper
+pyinstaller>=6.0    # creation de l'executable
